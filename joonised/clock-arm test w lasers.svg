@@ -1,0 +1,1804 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="297mm"
+   height="210mm"
+   viewBox="0 0 297 210"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.3.2 (091e20e, 2023-11-25, custom)"
+   sodipodi:docname="clock-arm test w lasers.svg"
+   inkscape:export-filename="clock-arm test w lasers.png"
+   inkscape:export-xdpi="96"
+   inkscape:export-ydpi="96"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns:a="http://ns.adobe.com/AdobeSVGViewerExtensions/3.0/"
+   xmlns:i="http://ns.adobe.com/AdobeIllustrator/10.0/">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     inkscape:zoom="1.1571781"
+     inkscape:cx="645.968"
+     inkscape:cy="442.02359"
+     inkscape:window-width="2187"
+     inkscape:window-height="1556"
+     inkscape:window-x="599"
+     inkscape:window-y="232"
+     inkscape:window-maximized="0"
+     inkscape:current-layer="layer1"
+     showguides="false" />
+  <defs
+     id="defs1">
+    <inkscape:path-effect
+       effect="bspline"
+       id="path-effect7"
+       is_visible="true"
+       lpeversion="1.3"
+       weight="33.333333"
+       steps="2"
+       helper_size="0"
+       apply_no_weight="true"
+       apply_with_weight="true"
+       only_selected="false"
+       uniform="false" />
+    <inkscape:path-effect
+       effect="bspline"
+       id="path-effect6"
+       is_visible="true"
+       lpeversion="1.3"
+       weight="33.333333"
+       steps="2"
+       helper_size="0"
+       apply_no_weight="true"
+       apply_with_weight="true"
+       only_selected="false"
+       uniform="false" />
+    <inkscape:path-effect
+       effect="bspline"
+       id="path-effect5"
+       is_visible="true"
+       lpeversion="1.3"
+       weight="33.333333"
+       steps="2"
+       helper_size="0"
+       apply_no_weight="true"
+       apply_with_weight="true"
+       only_selected="false"
+       uniform="false" />
+    <inkscape:path-effect
+       effect="bspline"
+       id="path-effect4"
+       is_visible="true"
+       lpeversion="1.3"
+       weight="33.333333"
+       steps="2"
+       helper_size="0"
+       apply_no_weight="true"
+       apply_with_weight="true"
+       only_selected="false"
+       uniform="false" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient45"
+       id="linearGradient454"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(0.8,0,0,0.8,-34.8284,-61.1108)"
+       x1="43.5355"
+       y1="118.0735"
+       x2="43.5355"
+       y2="92.333496" />
+    <linearGradient
+       y2="13.1309"
+       x2="28.721701"
+       y1="32.972698"
+       x1="28.721701"
+       gradientUnits="userSpaceOnUse"
+       id="linearGradient45">
+      <stop
+         id="stop32"
+         style="stop-color:#FEFCFC"
+         offset="0.0051" />
+      <stop
+         id="stop33"
+         style="stop-color:#E6A4A4"
+         offset="0.1497" />
+      <stop
+         id="stop35"
+         style="stop-color:#C62B2B"
+         offset="0.31696221" />
+      <stop
+         id="stop40"
+         style="stop-color:#BA0000"
+         offset="0.484559" />
+      <stop
+         id="stop41"
+         style="stop-color:#c32020;stop-opacity:1;"
+         offset="0.65232903" />
+      <stop
+         id="stop42"
+         style="stop-color:#de8787;stop-opacity:1;"
+         offset="0.8744626" />
+      <stop
+         id="stop43"
+         style="stop-color:#FFFFFF"
+         offset="1" />
+      <a:midPointStop
+         style="stop-color:#FFFFFF"
+         offset="0" />
+      <a:midPointStop
+         style="stop-color:#FFFFFF"
+         offset="0.4222" />
+      <a:midPointStop
+         style="stop-color:#BA0000"
+         offset="0.5056" />
+      <a:midPointStop
+         style="stop-color:#BA0000"
+         offset="0.4773" />
+      <a:midPointStop
+         style="stop-color:#FFFFFF"
+         offset="1" />
+    </linearGradient>
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient105"
+       id="linearGradient446"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(0.8,0,0,0.8,-34.8284,-61.1108)"
+       x1="43.5355"
+       y1="118.0735"
+       x2="43.5355"
+       y2="92.333496" />
+    <linearGradient
+       y2="13.1309"
+       x2="28.721701"
+       y1="32.972698"
+       x1="28.721701"
+       gradientUnits="userSpaceOnUse"
+       id="linearGradient105">
+      <stop
+         id="stop96"
+         style="stop-color:#FFFFFF"
+         offset="0" />
+      <stop
+         id="stop97"
+         style="stop-color:#fcfcfe;stop-opacity:1;"
+         offset="0.0051" />
+      <stop
+         id="stop98"
+         style="stop-color:#afa4e6;stop-opacity:1;"
+         offset="0.1497" />
+      <stop
+         id="stop99"
+         style="stop-color:#715ed3;stop-opacity:1;"
+         offset="0.27700001" />
+      <stop
+         id="stop100"
+         style="stop-color:#452bc6;stop-opacity:1;"
+         offset="0.38229999" />
+      <stop
+         id="stop101"
+         style="stop-color:#290cbd;stop-opacity:1;"
+         offset="0.46149999" />
+      <stop
+         id="stop102"
+         style="stop-color:#1f00ba;stop-opacity:1;"
+         offset="0.50559998" />
+      <stop
+         id="stop103"
+         style="stop-color:#806ed8;stop-opacity:1;"
+         offset="0.70770001" />
+      <stop
+         id="stop104"
+         style="stop-color:#dbd6f4;stop-opacity:1;"
+         offset="0.90990001" />
+      <stop
+         id="stop105"
+         style="stop-color:#FFFFFF"
+         offset="1" />
+      <a:midPointStop
+         style="stop-color:#FFFFFF"
+         offset="0" />
+      <a:midPointStop
+         style="stop-color:#FFFFFF"
+         offset="0.4222" />
+      <a:midPointStop
+         style="stop-color:#BA0000"
+         offset="0.5056" />
+      <a:midPointStop
+         style="stop-color:#BA0000"
+         offset="0.4773" />
+      <a:midPointStop
+         style="stop-color:#FFFFFF"
+         offset="1" />
+    </linearGradient>
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient30"
+       id="linearGradient453"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(0.8,0,0,0.8,-34.8284,-60.85844)"
+       x1="43.5355"
+       y1="107.446"
+       x2="43.5355"
+       y2="85.247253" />
+    <linearGradient
+       gradientTransform="matrix(0.8,0,0,0.8,-35.0284,-61.5817)"
+       y2="86.302696"
+       x2="63.7393"
+       y1="107.5635"
+       x1="63.7393"
+       gradientUnits="userSpaceOnUse"
+       id="linearGradient30">
+      <stop
+         id="stop21"
+         style="stop-color:#b4b4b4;stop-opacity:1;"
+         offset="0" />
+      <stop
+         id="stop22"
+         style="stop-color:#a2a2a2;stop-opacity:1;"
+         offset="0.25009999" />
+      <stop
+         id="stop23"
+         style="stop-color:#9b9b9b;stop-opacity:1;"
+         offset="0.428" />
+      <stop
+         id="stop24"
+         style="stop-color:#969696;stop-opacity:1;"
+         offset="0.51120001" />
+      <stop
+         id="stop25"
+         style="stop-color:#9b9ba0;stop-opacity:1;"
+         offset="0.58099997" />
+      <stop
+         id="stop26"
+         style="stop-color:#a2a2a2;stop-opacity:1;"
+         offset="0.72530001" />
+      <stop
+         id="stop29"
+         style="stop-color:#aaaaaa;stop-opacity:1;"
+         offset="0.93010002" />
+      <stop
+         id="stop30"
+         style="stop-color:#b4b4b4;stop-opacity:1;"
+         offset="1" />
+      <a:midPointStop
+         style="stop-color:#FFFFFF"
+         offset="0" />
+      <a:midPointStop
+         style="stop-color:#FFFFFF"
+         offset="0.4636" />
+      <a:midPointStop
+         style="stop-color:#FFFF3E"
+         offset="0.5112" />
+      <a:midPointStop
+         style="stop-color:#FFFF3E"
+         offset="0.5441" />
+      <a:midPointStop
+         style="stop-color:#FFFFFF"
+         offset="1" />
+    </linearGradient>
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient30"
+       id="linearGradient2"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(0.8,0,0,0.8,-34.8284,-60.85844)"
+       x1="43.5355"
+       y1="107.446"
+       x2="43.5355"
+       y2="85.247253" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient30"
+       id="linearGradient4"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(0.8,0,0,0.8,-34.8284,-60.85844)"
+       x1="43.5355"
+       y1="107.446"
+       x2="43.5355"
+       y2="85.247253" />
+    <radialGradient
+       inkscape:collect="always"
+       xlink:href="#radialGradient5264-99-3-0-2-1-3"
+       id="radialGradient451"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(2.7122849,-4.9331678e-8,1.3188837e-7,2.65854,-16.415678,-15.831995)"
+       cx="9.5870008"
+       cy="8.2452106"
+       fx="9.5870008"
+       fy="8.2452106"
+       r="6.7529998" />
+    <radialGradient
+       gradientUnits="userSpaceOnUse"
+       fy="7.4608998"
+       fx="8.8794003"
+       r="17.067101"
+       cy="7.4608998"
+       cx="8.8794003"
+       id="radialGradient5264-99-3-0-2-1-3">
+      <stop
+         id="stop5248-7-96-8-0-2-1"
+         style="stop-color:#c8c8c8;stop-opacity:1;"
+         offset="0" />
+      <stop
+         id="stop5250-9-8-5-3-7-5"
+         style="stop-color:#969696;stop-opacity:1;"
+         offset="0.68540001" />
+      <a:midPointStop
+         style="stop-color:#FEDE58"
+         offset="0" />
+      <a:midPointStop
+         style="stop-color:#FEDE58"
+         offset="0.5" />
+      <a:midPointStop
+         style="stop-color:#BA0000"
+         offset="0.6854" />
+    </radialGradient>
+    <marker
+       style="overflow:visible"
+       id="Triangle-3"
+       refX="0"
+       refY="0"
+       orient="auto-start-reverse"
+       inkscape:stockid="Triangle arrow"
+       markerWidth="1.20000005"
+       markerHeight="1"
+       viewBox="0 0 1 1"
+       inkscape:isstock="true"
+       inkscape:collect="always"
+       preserveAspectRatio="none">
+      <path
+         transform="scale(0.5)"
+         style="fill:context-stroke;fill-rule:evenodd;stroke:context-stroke;stroke-width:1pt"
+         d="M 5.77,0 -2.88,5 V -5 Z"
+         id="path135-31" />
+    </marker>
+    <marker
+       style="overflow:visible"
+       id="Triangle-3-0"
+       refX="0"
+       refY="0"
+       orient="auto-start-reverse"
+       inkscape:stockid="Triangle arrow"
+       markerWidth="1.2"
+       markerHeight="1"
+       viewBox="0 0 1 1"
+       inkscape:isstock="true"
+       inkscape:collect="always"
+       preserveAspectRatio="none">
+      <path
+         transform="scale(0.5)"
+         style="fill:context-stroke;fill-rule:evenodd;stroke:context-stroke;stroke-width:1pt"
+         d="M 5.77,0 -2.88,5 V -5 Z"
+         id="path135-31-0" />
+    </marker>
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient11422"
+       id="linearGradient450"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(0.8,0,0,0.8,-34.8284,-61.1108)"
+       x1="43.5355"
+       y1="112.7585"
+       x2="43.5355"
+       y2="76.388496" />
+    <linearGradient
+       id="linearGradient11422"
+       gradientUnits="userSpaceOnUse"
+       x1="350.0874"
+       y1="43.0298"
+       x2="350.0874"
+       y2="14.6831"
+       gradientTransform="matrix(0.35,0,0,1,-117.1952,-14.3086)">
+      <stop
+         offset="0.0056"
+         style="stop-color:#99acba;stop-opacity:1;"
+         id="stop11424" />
+      <stop
+         offset="0.5"
+         style="stop-color:#e0e2e3;stop-opacity:1;"
+         id="stop11426" />
+      <stop
+         offset="1"
+         style="stop-color:#99acba;stop-opacity:1;"
+         id="stop11428" />
+      <a:midPointStop
+         offset="0.0056"
+         style="stop-color:#89A4B6" />
+      <a:midPointStop
+         offset="0.5"
+         style="stop-color:#89A4B6" />
+      <a:midPointStop
+         offset="0.5"
+         style="stop-color:#FFFFFF" />
+      <a:midPointStop
+         offset="0.5"
+         style="stop-color:#FFFFFF" />
+      <a:midPointStop
+         offset="1"
+         style="stop-color:#89A4B6" />
+    </linearGradient>
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient2241"
+       id="linearGradient577"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(0.26458333,0,0,0.26458333,-111.33117,22.498002)"
+       x1="0"
+       y1="14.548"
+       x2="10.67"
+       y2="14.548" />
+    <linearGradient
+       gradientTransform="matrix(0.35,0,0,1,-116.2935,-14.3086)"
+       y2="22.892099"
+       x2="364.5545"
+       y1="34.8228"
+       x1="330.4668"
+       gradientUnits="userSpaceOnUse"
+       id="linearGradient2241">
+      <stop
+         id="stop2228"
+         style="stop-color:#e6e6e6;stop-opacity:1;"
+         offset="0" />
+      <stop
+         id="stop2230"
+         style="stop-color:#92a7b6;stop-opacity:1;"
+         offset="1" />
+      <a:midPointStop
+         style="stop-color:#FFFFFF"
+         offset="0" />
+      <a:midPointStop
+         style="stop-color:#FFFFFF"
+         offset="0.5" />
+      <a:midPointStop
+         style="stop-color:#89A4B6"
+         offset="1" />
+    </linearGradient>
+    <inkscape:path-effect
+       effect="bspline"
+       id="path-effect5-8"
+       is_visible="true"
+       lpeversion="1.3"
+       weight="33.333333"
+       steps="2"
+       helper_size="0"
+       apply_no_weight="true"
+       apply_with_weight="true"
+       only_selected="false"
+       uniform="false" />
+    <marker
+       style="overflow:visible"
+       id="Triangle-3-0-4"
+       refX="0"
+       refY="0"
+       orient="auto-start-reverse"
+       inkscape:stockid="Triangle arrow"
+       markerWidth="1.2"
+       markerHeight="1"
+       viewBox="0 0 1 1"
+       inkscape:isstock="true"
+       inkscape:collect="always"
+       preserveAspectRatio="none">
+      <path
+         transform="scale(0.5)"
+         style="fill:context-stroke;fill-rule:evenodd;stroke:context-stroke;stroke-width:1pt"
+         d="M 5.77,0 -2.88,5 V -5 Z"
+         id="path135-31-0-3" />
+    </marker>
+    <marker
+       style="overflow:visible"
+       id="Triangle-3-0-4-2"
+       refX="0"
+       refY="0"
+       orient="auto-start-reverse"
+       inkscape:stockid="Triangle arrow"
+       markerWidth="1.2"
+       markerHeight="1"
+       viewBox="0 0 1 1"
+       inkscape:isstock="true"
+       inkscape:collect="always"
+       preserveAspectRatio="none">
+      <path
+         transform="scale(0.5)"
+         style="fill:context-stroke;fill-rule:evenodd;stroke:context-stroke;stroke-width:1pt"
+         d="M 5.77,0 -2.88,5 V -5 Z"
+         id="path135-31-0-3-0" />
+    </marker>
+    <marker
+       style="overflow:visible"
+       id="Triangle-3-0-4-1"
+       refX="0"
+       refY="0"
+       orient="auto-start-reverse"
+       inkscape:stockid="Triangle arrow"
+       markerWidth="1.2"
+       markerHeight="1"
+       viewBox="0 0 1 1"
+       inkscape:isstock="true"
+       inkscape:collect="always"
+       preserveAspectRatio="none">
+      <path
+         transform="scale(0.5)"
+         style="fill:context-stroke;fill-rule:evenodd;stroke:context-stroke;stroke-width:1pt"
+         d="M 5.77,0 -2.88,5 V -5 Z"
+         id="path135-31-0-3-1" />
+    </marker>
+    <marker
+       style="overflow:visible"
+       id="Triangle-3-0-4-1-8"
+       refX="0"
+       refY="0"
+       orient="auto-start-reverse"
+       inkscape:stockid="Triangle arrow"
+       markerWidth="1.2"
+       markerHeight="1"
+       viewBox="0 0 1 1"
+       inkscape:isstock="true"
+       inkscape:collect="always"
+       preserveAspectRatio="none">
+      <path
+         transform="scale(0.5)"
+         style="fill:context-stroke;fill-rule:evenodd;stroke:context-stroke;stroke-width:1pt"
+         d="M 5.77,0 -2.88,5 V -5 Z"
+         id="path135-31-0-3-1-4" />
+    </marker>
+    <marker
+       style="overflow:visible"
+       id="Triangle-3-0-4-1-6"
+       refX="0"
+       refY="0"
+       orient="auto-start-reverse"
+       inkscape:stockid="Triangle arrow"
+       markerWidth="1.2"
+       markerHeight="1"
+       viewBox="0 0 1 1"
+       inkscape:isstock="true"
+       inkscape:collect="always"
+       preserveAspectRatio="none">
+      <path
+         transform="scale(0.5)"
+         style="fill:context-stroke;fill-rule:evenodd;stroke:context-stroke;stroke-width:1pt"
+         d="M 5.77,0 -2.88,5 V -5 Z"
+         id="path135-31-0-3-1-7" />
+    </marker>
+    <marker
+       style="overflow:visible"
+       id="Triangle-3-0-4-1-81"
+       refX="0"
+       refY="0"
+       orient="auto-start-reverse"
+       inkscape:stockid="Triangle arrow"
+       markerWidth="1.2"
+       markerHeight="1"
+       viewBox="0 0 1 1"
+       inkscape:isstock="true"
+       inkscape:collect="always"
+       preserveAspectRatio="none">
+      <path
+         transform="scale(0.5)"
+         style="fill:context-stroke;fill-rule:evenodd;stroke:context-stroke;stroke-width:1pt"
+         d="M 5.77,0 -2.88,5 V -5 Z"
+         id="path135-31-0-3-1-73" />
+    </marker>
+    <marker
+       style="overflow:visible"
+       id="Triangle-3-0-4-1-81-2"
+       refX="0"
+       refY="0"
+       orient="auto-start-reverse"
+       inkscape:stockid="Triangle arrow"
+       markerWidth="1.2"
+       markerHeight="1"
+       viewBox="0 0 1 1"
+       inkscape:isstock="true"
+       inkscape:collect="always"
+       preserveAspectRatio="none">
+      <path
+         transform="scale(0.5)"
+         style="fill:context-stroke;fill-rule:evenodd;stroke:context-stroke;stroke-width:1pt"
+         d="M 5.77,0 -2.88,5 V -5 Z"
+         id="path135-31-0-3-1-73-5" />
+    </marker>
+    <marker
+       style="overflow:visible"
+       id="Triangle-3-0-4-1-81-5"
+       refX="0"
+       refY="0"
+       orient="auto-start-reverse"
+       inkscape:stockid="Triangle arrow"
+       markerWidth="1.2"
+       markerHeight="1"
+       viewBox="0 0 1 1"
+       inkscape:isstock="true"
+       inkscape:collect="always"
+       preserveAspectRatio="none">
+      <path
+         transform="scale(0.5)"
+         style="fill:context-stroke;fill-rule:evenodd;stroke:context-stroke;stroke-width:1pt"
+         d="M 5.77,0 -2.88,5 V -5 Z"
+         id="path135-31-0-3-1-73-2" />
+    </marker>
+    <marker
+       style="overflow:visible"
+       id="Triangle-3-0-4-0"
+       refX="0"
+       refY="0"
+       orient="auto-start-reverse"
+       inkscape:stockid="Triangle arrow"
+       markerWidth="1.2"
+       markerHeight="1"
+       viewBox="0 0 1 1"
+       inkscape:isstock="true"
+       inkscape:collect="always"
+       preserveAspectRatio="none">
+      <path
+         transform="scale(0.5)"
+         style="fill:context-stroke;fill-rule:evenodd;stroke:context-stroke;stroke-width:1pt"
+         d="M 5.77,0 -2.88,5 V -5 Z"
+         id="path135-31-0-3-2" />
+    </marker>
+    <marker
+       style="overflow:visible"
+       id="Triangle-3-0-4-0-7"
+       refX="0"
+       refY="0"
+       orient="auto-start-reverse"
+       inkscape:stockid="Triangle arrow"
+       markerWidth="1.2"
+       markerHeight="1"
+       viewBox="0 0 1 1"
+       inkscape:isstock="true"
+       inkscape:collect="always"
+       preserveAspectRatio="none">
+      <path
+         transform="scale(0.5)"
+         style="fill:context-stroke;fill-rule:evenodd;stroke:context-stroke;stroke-width:1pt"
+         d="M 5.77,0 -2.88,5 V -5 Z"
+         id="path135-31-0-3-2-8" />
+    </marker>
+    <marker
+       style="overflow:visible"
+       id="Triangle-3-0-4-0-1"
+       refX="0"
+       refY="0"
+       orient="auto-start-reverse"
+       inkscape:stockid="Triangle arrow"
+       markerWidth="1.2"
+       markerHeight="1"
+       viewBox="0 0 1 1"
+       inkscape:isstock="true"
+       inkscape:collect="always"
+       preserveAspectRatio="none">
+      <path
+         transform="scale(0.5)"
+         style="fill:context-stroke;fill-rule:evenodd;stroke:context-stroke;stroke-width:1pt"
+         d="M 5.77,0 -2.88,5 V -5 Z"
+         id="path135-31-0-3-2-3" />
+    </marker>
+    <marker
+       style="overflow:visible"
+       id="Triangle-3-0-4-0-0"
+       refX="0"
+       refY="0"
+       orient="auto-start-reverse"
+       inkscape:stockid="Triangle arrow"
+       markerWidth="1.2"
+       markerHeight="1"
+       viewBox="0 0 1 1"
+       inkscape:isstock="true"
+       inkscape:collect="always"
+       preserveAspectRatio="none">
+      <path
+         transform="scale(0.5)"
+         style="fill:context-stroke;fill-rule:evenodd;stroke:context-stroke;stroke-width:1pt"
+         d="M 5.77,0 -2.88,5 V -5 Z"
+         id="path135-31-0-3-2-7" />
+    </marker>
+  </defs>
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1">
+    <rect
+       style="display:inline;fill:#295f24;fill-opacity:0.0390244;stroke:#323232;stroke-width:0.149999;stroke-dasharray:none;stroke-opacity:1"
+       id="rect458"
+       width="93.182762"
+       height="46.878284"
+       x="136.02443"
+       y="50.829163" />
+    <g
+       style="display:inline;stroke-width:1.24205;enable-background:new"
+       i:rgbTrio="#4F008000FFFF"
+       i:dimmedPercent="50"
+       i:layer="yes"
+       id="g433"
+       transform="matrix(-0.2638015,0,0,-0.26353536,43.62371,65.146358)">
+      <rect
+         id="rect429"
+         height="12.756"
+         width="56.693001"
+         i:knockout="Off"
+         y="0.375"
+         x="0.375"
+         style="display:inline;fill:#302b33;stroke-width:1.24205;enable-background:new"
+         transform="translate(3.0799673e-5,-3.0040244e-5)" />
+      <rect
+         id="rect430"
+         height="12.756"
+         width="56.693001"
+         i:knockout="Off"
+         y="32.973"
+         x="0.375"
+         style="display:inline;fill:#302b33;stroke-width:1.24205;enable-background:new"
+         transform="translate(3.0799673e-5,-3.0040244e-5)" />
+      <rect
+         id="rect431"
+         height="19.841999"
+         width="56.693001"
+         i:knockout="Off"
+         y="13.131"
+         x="0.375"
+         style="display:inline;fill:url(#linearGradient454);fill-opacity:1;stroke:#000000;stroke-width:0.93299;stroke-dasharray:none;enable-background:new"
+         transform="translate(3.0799673e-5,-3.0040244e-5)" />
+      <rect
+         id="rect432"
+         height="39.686001"
+         width="4.2519999"
+         i:knockout="Off"
+         y="3.2090001"
+         x="57.068001"
+         style="display:inline;stroke:#000000;stroke-width:0.931537;enable-background:new"
+         transform="translate(3.0799673e-5,-3.0040244e-5)" />
+      <rect
+         id="rect433"
+         height="45.354"
+         width="56.693001"
+         i:knockout="Off"
+         y="0.375"
+         x="0.375"
+         style="display:inline;fill:none;stroke:#000000;stroke-width:0.931537;enable-background:new"
+         transform="translate(3.0799673e-5,-3.0040244e-5)" />
+    </g>
+    <g
+       id="g395"
+       style="display:inline;enable-background:new"
+       transform="matrix(-0.26458333,0,0,0.26458333,43.441704,81.695401)">
+      <rect
+         id="rect383"
+         height="12.756"
+         width="56.693001"
+         i:knockout="Off"
+         y="0.375"
+         x="0.375"
+         style="fill:#302b33" />
+      <rect
+         id="rect384"
+         height="12.756"
+         width="56.693001"
+         i:knockout="Off"
+         y="32.973"
+         x="0.375"
+         style="fill:#302b33" />
+      <linearGradient
+         y2="13.1309"
+         x2="28.721701"
+         y1="32.972698"
+         x1="28.721701"
+         gradientUnits="userSpaceOnUse"
+         id="linearGradient393">
+        <stop
+           id="stop384"
+           style="stop-color:#FFFFFF"
+           offset="0" />
+        <stop
+           id="stop385"
+           style="stop-color:#FEFCFC"
+           offset="0.0051" />
+        <stop
+           id="stop386"
+           style="stop-color:#E6A4A4"
+           offset="0.1497" />
+        <stop
+           id="stop387"
+           style="stop-color:#D35E5E"
+           offset="0.277" />
+        <stop
+           id="stop388"
+           style="stop-color:#C62B2B"
+           offset="0.3823" />
+        <stop
+           id="stop389"
+           style="stop-color:#BD0C0C"
+           offset="0.4615" />
+        <stop
+           id="stop390"
+           style="stop-color:#BA0000"
+           offset="0.5056" />
+        <stop
+           id="stop391"
+           style="stop-color:#D86E6E"
+           offset="0.7077" />
+        <stop
+           id="stop392"
+           style="stop-color:#F4D6D6"
+           offset="0.9099" />
+        <stop
+           id="stop393"
+           style="stop-color:#FFFFFF"
+           offset="1" />
+        <a:midPointStop
+           style="stop-color:#FFFFFF"
+           offset="0" />
+        <a:midPointStop
+           style="stop-color:#FFFFFF"
+           offset="0.4222" />
+        <a:midPointStop
+           style="stop-color:#BA0000"
+           offset="0.5056" />
+        <a:midPointStop
+           style="stop-color:#BA0000"
+           offset="0.4773" />
+        <a:midPointStop
+           style="stop-color:#FFFFFF"
+           offset="1" />
+      </linearGradient>
+      <rect
+         id="rect393"
+         height="19.841999"
+         width="56.693001"
+         i:knockout="Off"
+         y="13.131"
+         x="0.375"
+         style="display:inline;fill:url(#linearGradient446);fill-opacity:1;stroke:#000000;stroke-width:0.75" />
+      <rect
+         id="rect394"
+         height="39.686001"
+         width="4.2519999"
+         i:knockout="Off"
+         y="3.2090001"
+         x="57.068001"
+         style="display:inline;stroke:#000000;stroke-width:0.75" />
+      <rect
+         id="rect395"
+         height="45.354"
+         width="56.693001"
+         i:knockout="Off"
+         y="0.375"
+         x="0.375"
+         style="display:inline;fill:none;stroke:#000000;stroke-width:0.75" />
+    </g>
+    <path
+       style="display:inline;fill:none;stroke:#d71b2f;stroke-width:0.930001;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;enable-background:new"
+       d="m 44.208723,59.071352 h 59.773037 2.66332"
+       id="path383"
+       sodipodi:nodetypes="ccc" />
+    <g
+       id="g428"
+       transform="matrix(-0.27811518,0,0,-0.27290889,61.239137,63.49762)"
+       style="display:inline;stroke-width:1.18871"
+       inkscape:label="OG EOM">
+      <linearGradient
+         gradientTransform="matrix(0.8,0,0,0.8,-35.0284,-61.5817)"
+         y2="86.302696"
+         x2="63.7393"
+         y1="107.5635"
+         x1="63.7393"
+         gradientUnits="userSpaceOnUse"
+         id="linearGradient426">
+        <stop
+           id="stop419"
+           style="stop-color:#FFFFFF"
+           offset="0" />
+        <stop
+           id="stop420"
+           style="stop-color:#FFFF99"
+           offset="0.2501" />
+        <stop
+           id="stop421"
+           style="stop-color:#FFFF58"
+           offset="0.428" />
+        <stop
+           id="stop422"
+           style="stop-color:#FFFF3E"
+           offset="0.5112" />
+        <stop
+           id="stop423"
+           style="stop-color:#FFFF53"
+           offset="0.581" />
+        <stop
+           id="stop424"
+           style="stop-color:#FFFF89"
+           offset="0.7253" />
+        <stop
+           id="stop425"
+           style="stop-color:#FFFFE0"
+           offset="0.9301" />
+        <stop
+           id="stop426"
+           style="stop-color:#FFFFFF"
+           offset="1" />
+        <a:midPointStop
+           style="stop-color:#FFFFFF"
+           offset="0" />
+        <a:midPointStop
+           style="stop-color:#FFFFFF"
+           offset="0.4636" />
+        <a:midPointStop
+           style="stop-color:#FFFF3E"
+           offset="0.5112" />
+        <a:midPointStop
+           style="stop-color:#FFFF3E"
+           offset="0.5441" />
+        <a:midPointStop
+           style="stop-color:#FFFFFF"
+           offset="1" />
+      </linearGradient>
+      <rect
+         id="rect426"
+         height="17.009001"
+         width="31.18"
+         i:knockout="Off"
+         y="7.7143598"
+         x="0.375"
+         style="fill:url(#linearGradient453);fill-opacity:1;stroke:#323232;stroke-width:0.544465;stroke-dasharray:none;stroke-opacity:1" />
+      <rect
+         id="rect427"
+         height="4.2519999"
+         width="31.181"
+         i:knockout="Off"
+         y="1.4225619"
+         x="0.37450027"
+         style="fill:#99acba;fill-opacity:1;stroke:none;stroke-width:0.544465;stroke-dasharray:none;stroke-opacity:1" />
+      <rect
+         id="rect428"
+         height="4.2519999"
+         width="31.181"
+         i:knockout="Off"
+         y="26.763159"
+         x="0.37450027"
+         style="fill:#99acba;fill-opacity:1;stroke:none;stroke-width:0.544465;stroke-dasharray:none;stroke-opacity:1" />
+    </g>
+    <g
+       id="g428-8"
+       transform="matrix(-0.27811518,0,0,-0.27290889,90.607881,63.49762)"
+       style="display:inline;stroke-width:1.18871"
+       inkscape:label="OG EOM">
+      <linearGradient
+         gradientTransform="matrix(0.8,0,0,0.8,-35.0284,-61.5817)"
+         y2="86.302696"
+         x2="63.7393"
+         y1="107.5635"
+         x1="63.7393"
+         gradientUnits="userSpaceOnUse"
+         id="linearGradient1">
+        <stop
+           id="stop419-0"
+           style="stop-color:#FFFFFF"
+           offset="0" />
+        <stop
+           id="stop420-9"
+           style="stop-color:#FFFF99"
+           offset="0.2501" />
+        <stop
+           id="stop421-1"
+           style="stop-color:#FFFF58"
+           offset="0.428" />
+        <stop
+           id="stop422-7"
+           style="stop-color:#FFFF3E"
+           offset="0.5112" />
+        <stop
+           id="stop423-4"
+           style="stop-color:#FFFF53"
+           offset="0.581" />
+        <stop
+           id="stop424-1"
+           style="stop-color:#FFFF89"
+           offset="0.7253" />
+        <stop
+           id="stop425-4"
+           style="stop-color:#FFFFE0"
+           offset="0.9301" />
+        <stop
+           id="stop426-0"
+           style="stop-color:#FFFFFF"
+           offset="1" />
+        <a:midPointStop
+           style="stop-color:#FFFFFF"
+           offset="0" />
+        <a:midPointStop
+           style="stop-color:#FFFFFF"
+           offset="0.4636" />
+        <a:midPointStop
+           style="stop-color:#FFFF3E"
+           offset="0.5112" />
+        <a:midPointStop
+           style="stop-color:#FFFF3E"
+           offset="0.5441" />
+        <a:midPointStop
+           style="stop-color:#FFFFFF"
+           offset="1" />
+      </linearGradient>
+      <rect
+         id="rect426-9"
+         height="17.009001"
+         width="31.18"
+         i:knockout="Off"
+         y="7.7143598"
+         x="0.375"
+         style="fill:url(#linearGradient2);fill-opacity:1;stroke:#323232;stroke-width:0.544465;stroke-dasharray:none;stroke-opacity:1" />
+      <rect
+         id="rect427-5"
+         height="4.2519999"
+         width="31.181"
+         i:knockout="Off"
+         y="1.4225619"
+         x="0.37450027"
+         style="fill:#99acba;fill-opacity:1;stroke:none;stroke-width:0.544465;stroke-dasharray:none;stroke-opacity:1" />
+      <rect
+         id="rect428-7"
+         height="4.2519999"
+         width="31.181"
+         i:knockout="Off"
+         y="26.763159"
+         x="0.37450027"
+         style="fill:#99acba;fill-opacity:1;stroke:none;stroke-width:0.544465;stroke-dasharray:none;stroke-opacity:1" />
+    </g>
+    <g
+       id="g341"
+       transform="translate(31.62224,-329.79502)"
+       style="display:inline">
+      <rect
+         style="fill:#ffffff;fill-opacity:1;stroke:#323232;stroke-width:0.15;stroke-linecap:square;stroke-opacity:1"
+         id="rect341"
+         width="27.314945"
+         height="6.909555"
+         x="132.2058"
+         y="385.93585" />
+      <text
+         xml:space="preserve"
+         style="display:inline;font-size:3.88032px;font-family:Arial;-inkscape-font-specification:Arial;fill:#fffffb;stroke:#323232;stroke-width:0.149991;stroke-linecap:square"
+         x="136.08682"
+         y="390.69589"
+         id="text341"
+         transform="matrix(1.0000618,0,0,0.99993818,6.4583332e-7,-8.7499999e-6)"><tspan
+           sodipodi:role="line"
+           id="tspan341"
+           style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:3.88032px;font-family:Arial;-inkscape-font-specification:'Arial Bold';fill:#323232;fill-opacity:1;stroke:none;stroke-width:0.149991"
+           x="136.08682"
+           y="390.69589">Delay Line</tspan></text>
+    </g>
+    <g
+       id="g341-7"
+       transform="translate(31.62224,-300.11545)"
+       style="display:inline">
+      <rect
+         style="fill:#ffffff;fill-opacity:1;stroke:#323232;stroke-width:0.15;stroke-linecap:square;stroke-opacity:1"
+         id="rect341-1"
+         width="27.314945"
+         height="6.909555"
+         x="132.2058"
+         y="385.93585"
+         inkscape:label="rect341-1" />
+      <text
+         xml:space="preserve"
+         style="display:inline;font-size:3.88032px;font-family:Arial;-inkscape-font-specification:Arial;fill:#fffffb;stroke:#323232;stroke-width:0.149991;stroke-linecap:square"
+         x="136.08682"
+         y="390.69589"
+         id="text341-8"
+         transform="matrix(1.0000618,0,0,0.99993818,6.4583332e-7,3.7500001e-6)"><tspan
+           sodipodi:role="line"
+           id="tspan341-5"
+           style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:3.88032px;font-family:Arial;-inkscape-font-specification:'Arial Bold';fill:#323232;fill-opacity:1;stroke:none;stroke-width:0.149991"
+           x="136.08682"
+           y="390.69589">Delay Line</tspan></text>
+    </g>
+    <path
+       style="fill:none;stroke:#000004;stroke-width:0.259355;stroke-linecap:square;stroke-opacity:1;marker-end:url(#Triangle-3)"
+       d="m 26.51497,88.113771 c -1.94012,-0.808384 -3.88024,-1.616767 -5.497019,-2.883251 -1.61678,-1.266485 -2.910166,-2.990999 -3.772446,-5.146714 -0.86228,-2.155715 -1.293409,-4.742488 -1.508978,-7.329341 -0.215569,-2.586852 -0.215569,-5.173628 -0.08084,-7.005973 0.134733,-1.832346 0.404189,-2.910171 1.212586,-3.853292 0.808396,-0.943122 2.155675,-1.751489 3.36826,-2.182627 1.212586,-0.431138 2.290409,-0.485029 3.368264,-0.511975 1.077855,-0.02695 2.155678,-0.02695 3.233521,-0.02695"
+       id="path6"
+       inkscape:path-effect="#path-effect6"
+       inkscape:original-d="m 26.51497,88.113771 c -1.94012,-0.808384 -3.88024,-1.616766 -5.820359,-2.42515 -1.29344,-1.724586 -2.586827,-3.4491 -3.88024,-5.173651 -0.431146,-2.586879 -0.862275,-5.173652 -1.293413,-7.760481 0,-2.586876 0,-5.173652 0,-7.760478 0.269466,-1.077865 0.538922,-2.15569 0.808383,-3.233533 1.347332,-0.8084 2.694611,-1.616766 4.041916,-2.42515 1.077866,-0.05389 2.155689,-0.107783 3.233533,-0.161676 1.077866,0 2.155689,0 3.233532,0"
+       transform="matrix(0.92916333,0,0,1,1.130894,0)" />
+    <g
+       id="g444"
+       style="display:inline"
+       transform="matrix(1.2377548,0,0,-1.2377548,44.679562,187.02158)"
+       inkscape:label="DAC original">
+      <rect
+         style="fill:#ffffff;fill-opacity:1;stroke:#323232;stroke-width:0.121187;stroke-dasharray:none;stroke-opacity:1"
+         id="rect444"
+         width="8.8224192"
+         height="5.5362973"
+         x="137.53268"
+         y="100.18114" />
+      <text
+         xml:space="preserve"
+         style="font-size:3.13516px;fill:#667982;fill-opacity:1;stroke:#000000;stroke-width:0.391999;stroke-opacity:1"
+         x="138.51482"
+         y="-101.82718"
+         id="text444"
+         transform="scale(1,-1)"><tspan
+           sodipodi:role="line"
+           style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:3.13516px;font-family:Arial;-inkscape-font-specification:Arial;fill:#323232;fill-opacity:1;stroke:none;stroke-width:0.392"
+           x="138.51482"
+           y="-101.82718"
+           id="tspan444"
+           rotate="0 0 0 0">DAC</tspan></text>
+    </g>
+    <g
+       id="g444-8"
+       style="display:inline"
+       transform="matrix(1.2377548,0,0,-1.2377548,44.679562,216.70115)"
+       inkscape:label="DAC original">
+      <rect
+         style="fill:#ffffff;fill-opacity:1;stroke:#323232;stroke-width:0.121187;stroke-dasharray:none;stroke-opacity:1"
+         id="rect444-5"
+         width="8.8224192"
+         height="5.5362973"
+         x="137.53268"
+         y="100.18114" />
+      <text
+         xml:space="preserve"
+         style="font-size:3.13516px;fill:#667982;fill-opacity:1;stroke:#000000;stroke-width:0.391999;stroke-opacity:1"
+         x="138.51482"
+         y="-101.82718"
+         id="text444-4"
+         transform="scale(1,-1)"><tspan
+           sodipodi:role="line"
+           style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:3.13516px;font-family:Arial;-inkscape-font-specification:Arial;fill:#323232;fill-opacity:1;stroke:none;stroke-width:0.392"
+           x="138.51482"
+           y="-101.82718"
+           id="tspan444-9"
+           rotate="0 0 0 0">DAC</tspan></text>
+    </g>
+    <polygon
+       style="display:inline;fill:#ffffff;fill-opacity:1;stroke:#323232;stroke-width:0.566929;stroke-dasharray:none;stroke-opacity:1;enable-background:new"
+       i:knockout="Off"
+       points="0.375,0.65 32.266,19.062 0.375,37.473 "
+       id="polygon440"
+       transform="matrix(0,-0.26458333,0.26458333,0,10.876342,72.869019)" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.175px;font-family:Arial;-inkscape-font-specification:Arial;text-align:center;text-anchor:middle;fill:#ffffff;fill-opacity:1;stroke:#323232;stroke-width:0.15;stroke-linecap:square;stroke-dasharray:none;stroke-opacity:1"
+       x="16.206099"
+       y="71.682312"
+       id="text442"><tspan
+         sodipodi:role="line"
+         id="tspan442"
+         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-family:Arial;-inkscape-font-specification:'Arial Bold';fill:#323232;fill-opacity:1;stroke:none;stroke-width:0.15"
+         x="16.206099"
+         y="71.682312">PLL</tspan></text>
+    <g
+       id="g441"
+       transform="translate(190.77943,-365.49038)"
+       style="display:inline"
+       inkscape:label="OG PM">
+      <rect
+         style="fill:#ffffff;fill-opacity:1;stroke:#323232;stroke-width:0.15;stroke-dasharray:none;stroke-opacity:1"
+         id="rect440"
+         width="29.457405"
+         height="6.9029999"
+         x="52.864201"
+         y="421.63449" />
+      <text
+         xml:space="preserve"
+         style="font-size:3.88056px;text-align:center;text-anchor:middle;fill:#667982;fill-opacity:1;stroke:#000000;stroke-width:0.485199;stroke-opacity:1"
+         x="67.427109"
+         y="426.45215"
+         id="text441"><tspan
+           sodipodi:role="line"
+           style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:3.88056px;font-family:Arial;-inkscape-font-specification:Arial;text-align:center;text-anchor:middle;fill:#323232;fill-opacity:1;stroke:none;stroke-width:0.4852"
+           x="67.427109"
+           y="426.45215"
+           id="tspan441">Phasemeter</tspan></text>
+    </g>
+    <g
+       id="g441-5"
+       transform="translate(190.77943,-335.81081)"
+       style="display:inline"
+       inkscape:label="OG PM">
+      <rect
+         style="fill:#ffffff;fill-opacity:1;stroke:#323232;stroke-width:0.15;stroke-dasharray:none;stroke-opacity:1"
+         id="rect440-4"
+         width="29.457405"
+         height="6.9029999"
+         x="52.864201"
+         y="421.63449" />
+      <text
+         xml:space="preserve"
+         style="font-size:3.88056px;text-align:center;text-anchor:middle;fill:#667982;fill-opacity:1;stroke:#000000;stroke-width:0.485199;stroke-opacity:1"
+         x="67.427109"
+         y="426.45215"
+         id="text441-8"><tspan
+           sodipodi:role="line"
+           style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:3.88056px;font-family:Arial;-inkscape-font-specification:Arial;text-align:center;text-anchor:middle;fill:#323232;fill-opacity:1;stroke:none;stroke-width:0.4852"
+           x="67.427109"
+           y="426.45215"
+           id="tspan441-4">Phasemeter</tspan></text>
+    </g>
+    <g
+       id="g445"
+       transform="matrix(1.2377548,0,0,-1.2377548,-30.097362,216.70115)"
+       style="display:inline;stroke-width:1.0002;stroke-dasharray:none"
+       inkscape:label="ADC original">
+      <rect
+         style="display:inline;fill:#ffffff;fill-opacity:1;stroke:#323232;stroke-width:0.121187;stroke-dasharray:none;stroke-opacity:1"
+         id="rect445"
+         width="8.8224192"
+         height="5.5362973"
+         x="137.53268"
+         y="100.18114" />
+      <text
+         xml:space="preserve"
+         style="font-size:3.13516px;display:inline;fill:#667982;fill-opacity:1;stroke:#000000;stroke-width:1.0002;stroke-dasharray:none;stroke-opacity:1"
+         x="138.6281"
+         y="-101.82718"
+         id="text445"
+         transform="scale(1,-1)"><tspan
+           sodipodi:role="line"
+           style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:3.13516px;font-family:Arial;-inkscape-font-specification:Arial;fill:#323232;fill-opacity:1;stroke:none;stroke-width:1.0002;stroke-dasharray:none"
+           x="138.6281"
+           y="-101.82718"
+           id="tspan445"
+           rotate="0 0 0 0">ADC</tspan></text>
+    </g>
+    <g
+       id="g445-7"
+       transform="matrix(1.2377548,0,0,-1.2377548,-30.097362,187.02158)"
+       style="display:inline;stroke-width:1.0002;stroke-dasharray:none"
+       inkscape:label="ADC original">
+      <rect
+         style="display:inline;fill:#ffffff;fill-opacity:1;stroke:#323232;stroke-width:0.121187;stroke-dasharray:none;stroke-opacity:1"
+         id="rect445-6"
+         width="8.8224192"
+         height="5.5362973"
+         x="137.53268"
+         y="100.18114" />
+      <text
+         xml:space="preserve"
+         style="font-size:3.13516px;display:inline;fill:#667982;fill-opacity:1;stroke:#000000;stroke-width:1.0002;stroke-dasharray:none;stroke-opacity:1"
+         x="138.6281"
+         y="-101.82718"
+         id="text445-6"
+         transform="scale(1,-1)"><tspan
+           sodipodi:role="line"
+           style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:3.13516px;font-family:Arial;-inkscape-font-specification:Arial;fill:#323232;fill-opacity:1;stroke:none;stroke-width:1.0002;stroke-dasharray:none"
+           x="138.6281"
+           y="-101.82718"
+           id="tspan445-0"
+           rotate="0 0 0 0">ADC</tspan></text>
+    </g>
+    <g
+       style="display:inline;stroke-width:1.04332;enable-background:new"
+       id="g357"
+       transform="matrix(0.25359814,0,0,0.25359814,200.26948,55.906262)"
+       inkscape:label="OG mixer">
+      <radialGradient
+         id="radialGradient356"
+         cx="14.5483"
+         cy="14.5479"
+         r="14.1733"
+         fx="14.5483"
+         fy="14.5479"
+         gradientUnits="userSpaceOnUse">
+        <stop
+           offset="0.0056"
+           style="stop-color:#A0A0A0"
+           id="stop343" />
+        <stop
+           offset="0.2268"
+           style="stop-color:#A3A3A3"
+           id="stop344" />
+        <stop
+           offset="0.3952"
+           style="stop-color:#ADADAD"
+           id="stop345" />
+        <stop
+           offset="0.5462"
+           style="stop-color:#BDBDBD"
+           id="stop346" />
+        <stop
+           offset="0.6869"
+           style="stop-color:#D4D4D4"
+           id="stop347" />
+        <stop
+           offset="0.8195"
+           style="stop-color:#F1F1F1"
+           id="stop348" />
+        <stop
+           offset="0.8708"
+           style="stop-color:#FFFFFF"
+           id="stop349" />
+        <stop
+           offset="0.8855"
+           style="stop-color:#FAFAFA"
+           id="stop350" />
+        <stop
+           offset="0.9032"
+           style="stop-color:#EBEBEC"
+           id="stop351" />
+        <stop
+           offset="0.9227"
+           style="stop-color:#D3D2D4"
+           id="stop352" />
+        <stop
+           offset="0.9433"
+           style="stop-color:#B2B0B3"
+           id="stop353" />
+        <stop
+           offset="0.9648"
+           style="stop-color:#878489"
+           id="stop354" />
+        <stop
+           offset="0.9867"
+           style="stop-color:#534F56"
+           id="stop355" />
+        <stop
+           offset="1"
+           style="stop-color:#302B33"
+           id="stop356" />
+        <a:midPointStop
+           offset="0.0056"
+           style="stop-color:#A0A0A0" />
+        <a:midPointStop
+           offset="0.7597"
+           style="stop-color:#A0A0A0" />
+        <a:midPointStop
+           offset="0.8708"
+           style="stop-color:#FFFFFF" />
+        <a:midPointStop
+           offset="0.6667"
+           style="stop-color:#FFFFFF" />
+        <a:midPointStop
+           offset="1"
+           style="stop-color:#302B33" />
+      </radialGradient>
+      <circle
+         style="fill:#ffffff;fill-opacity:1;stroke:#323232;stroke-width:0.591487;stroke-dasharray:none;stroke-opacity:1"
+         i:knockout="Off"
+         cx="14.549"
+         cy="14.548"
+         r="14.174"
+         id="circle356" />
+      <line
+         style="fill:none;stroke:#323232;stroke-width:1.18297;stroke-dasharray:none;stroke-opacity:1"
+         i:knockout="Off"
+         x1="4.6368923"
+         y1="4.6368923"
+         x2="24.337933"
+         y2="24.337933"
+         id="line356" />
+      <line
+         style="fill:none;stroke:#323232;stroke-width:1.18297;stroke-dasharray:none;stroke-opacity:1"
+         i:knockout="Off"
+         x1="4.5167184"
+         y1="24.578285"
+         x2="24.458109"
+         y2="4.6368933"
+         id="line357" />
+    </g>
+    <g
+       style="display:inline;stroke-width:1.04332;enable-background:new"
+       id="g357-0"
+       transform="matrix(0.25359814,0,0,0.25359814,200.26948,85.585822)"
+       inkscape:label="OG mixer">
+      <radialGradient
+         id="radialGradient356-3"
+         cx="14.5483"
+         cy="14.5479"
+         r="14.1733"
+         fx="14.5483"
+         fy="14.5479"
+         gradientUnits="userSpaceOnUse">
+        <stop
+           offset="0.0056"
+           style="stop-color:#A0A0A0"
+           id="stop343-6" />
+        <stop
+           offset="0.2268"
+           style="stop-color:#A3A3A3"
+           id="stop344-0" />
+        <stop
+           offset="0.3952"
+           style="stop-color:#ADADAD"
+           id="stop345-2" />
+        <stop
+           offset="0.5462"
+           style="stop-color:#BDBDBD"
+           id="stop346-9" />
+        <stop
+           offset="0.6869"
+           style="stop-color:#D4D4D4"
+           id="stop347-9" />
+        <stop
+           offset="0.8195"
+           style="stop-color:#F1F1F1"
+           id="stop348-3" />
+        <stop
+           offset="0.8708"
+           style="stop-color:#FFFFFF"
+           id="stop349-2" />
+        <stop
+           offset="0.8855"
+           style="stop-color:#FAFAFA"
+           id="stop350-1" />
+        <stop
+           offset="0.9032"
+           style="stop-color:#EBEBEC"
+           id="stop351-2" />
+        <stop
+           offset="0.9227"
+           style="stop-color:#D3D2D4"
+           id="stop352-2" />
+        <stop
+           offset="0.9433"
+           style="stop-color:#B2B0B3"
+           id="stop353-9" />
+        <stop
+           offset="0.9648"
+           style="stop-color:#878489"
+           id="stop354-6" />
+        <stop
+           offset="0.9867"
+           style="stop-color:#534F56"
+           id="stop355-1" />
+        <stop
+           offset="1"
+           style="stop-color:#302B33"
+           id="stop356-3" />
+        <a:midPointStop
+           offset="0.0056"
+           style="stop-color:#A0A0A0" />
+        <a:midPointStop
+           offset="0.7597"
+           style="stop-color:#A0A0A0" />
+        <a:midPointStop
+           offset="0.8708"
+           style="stop-color:#FFFFFF" />
+        <a:midPointStop
+           offset="0.6667"
+           style="stop-color:#FFFFFF" />
+        <a:midPointStop
+           offset="1"
+           style="stop-color:#302B33" />
+      </radialGradient>
+      <circle
+         style="fill:#ffffff;fill-opacity:1;stroke:#323232;stroke-width:0.591487;stroke-dasharray:none;stroke-opacity:1"
+         i:knockout="Off"
+         cx="14.549"
+         cy="14.548"
+         r="14.174"
+         id="circle356-0" />
+      <line
+         style="fill:none;stroke:#323232;stroke-width:1.18297;stroke-dasharray:none;stroke-opacity:1"
+         i:knockout="Off"
+         x1="4.6368923"
+         y1="4.6368923"
+         x2="24.337933"
+         y2="24.337933"
+         id="line356-8" />
+      <line
+         style="fill:none;stroke:#323232;stroke-width:1.18297;stroke-dasharray:none;stroke-opacity:1"
+         i:knockout="Off"
+         x1="4.5167184"
+         y1="24.578285"
+         x2="24.458109"
+         y2="4.6368933"
+         id="line357-7" />
+    </g>
+    <path
+       style="display:inline;fill:none;stroke:#323232;stroke-width:0.25;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#Triangle-3-0);enable-background:new"
+       d="m 110.42499,59.305847 h 28.70548"
+       id="path381"
+       sodipodi:nodetypes="cc" />
+    <path
+       style="display:inline;fill:none;stroke:#323232;stroke-width:0.25;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#Triangle-3-0-4);enable-background:new"
+       d="m 151.11274,59.522029 h 12.07717"
+       id="path381-7"
+       sodipodi:nodetypes="cc" />
+    <path
+       style="display:inline;fill:none;stroke:#323232;stroke-width:0.35;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#Triangle-3-0-4-0);enable-background:new"
+       d="M 247.72201,56.042307 V 46.025538"
+       id="path381-7-80"
+       sodipodi:nodetypes="cc" />
+    <path
+       style="display:inline;fill:none;stroke:#323232;stroke-width:0.35;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#Triangle-3-0-4-0-1);enable-background:new"
+       d="M 56.845266,43.39012 V 53.406889"
+       id="path381-7-80-9"
+       sodipodi:nodetypes="cc" />
+    <path
+       style="display:inline;fill:none;stroke:#323232;stroke-width:0.35;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#Triangle-3-0-4-0-0);enable-background:new"
+       d="M 86.376404,43.537163 V 53.553932"
+       id="path381-7-80-2"
+       sodipodi:nodetypes="cc" />
+    <path
+       style="display:inline;fill:none;stroke:#323232;stroke-width:0.35;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#Triangle-3-0-4-0-7);enable-background:new"
+       d="M 265.43217,85.797367 V 75.780598"
+       id="path381-7-80-8"
+       sodipodi:nodetypes="cc" />
+    <path
+       style="display:inline;fill:none;stroke:#323232;stroke-width:0.25;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#Triangle-3-0-4-2);enable-background:new"
+       d="m 150.75328,89.045257 h 12.07717"
+       id="path381-7-1"
+       sodipodi:nodetypes="cc" />
+    <path
+       style="display:inline;fill:none;stroke:#323232;stroke-width:0.25;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#Triangle-3-0-4-1);enable-background:new"
+       d="m 191.28335,59.676032 h 7.83732"
+       id="path381-7-8"
+       sodipodi:nodetypes="cc" />
+    <path
+       style="display:inline;fill:none;stroke:#323232;stroke-width:0.25;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#Triangle-3-0-4-1-8);enable-background:new"
+       d="m 191.33071,88.954379 h 7.83732"
+       id="path381-7-8-7"
+       sodipodi:nodetypes="cc" />
+    <path
+       style="display:inline;fill:none;stroke:#323232;stroke-width:0.25;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#Triangle-3-0-4-1-6);enable-background:new"
+       d="m 207.31142,59.609594 h 6.64427"
+       id="path381-7-8-5"
+       sodipodi:nodetypes="cc" />
+    <path
+       style="display:inline;fill:none;stroke:#323232;stroke-width:0.25;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#Triangle-3-0-4-1-81);enable-background:new"
+       d="m 207.41728,89.2873 h 6.36355"
+       id="path381-7-8-8"
+       sodipodi:nodetypes="cc" />
+    <path
+       style="display:inline;fill:none;stroke:#323232;stroke-width:0.25;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#Triangle-3-0-4-1-81-2);enable-background:new"
+       d="m 225.93952,89.433632 h 16.48571"
+       id="path381-7-8-8-7"
+       sodipodi:nodetypes="cc" />
+    <path
+       style="display:inline;fill:none;stroke:#323232;stroke-width:0.249999;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#Triangle-3-0-4-1-81-5);enable-background:new"
+       d="m 225.86143,59.712732 h 16.64962"
+       id="path381-7-8-8-3"
+       sodipodi:nodetypes="cc" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:3.175px;font-family:Arial;-inkscape-font-specification:'Arial Bold';display:inline;fill:#d71b2f;fill-opacity:0.03;stroke:#323232;stroke-width:0.246;stroke-linecap:square;stroke-dasharray:none;stroke-opacity:1"
+       x="103.07891"
+       y="123.65094"
+       id="text461"><tspan
+         sodipodi:role="line"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.175px;font-family:Arial;-inkscape-font-specification:Arial;fill:#646464;fill-opacity:1;stroke:none;stroke-width:0.246"
+         x="103.07891"
+         y="123.65094"
+         id="tspan461">100 MHz</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:3.52778px;font-family:Arial;-inkscape-font-specification:'Arial Bold';display:inline;fill:#d71b2f;fill-opacity:0.03;stroke:#323232;stroke-width:0.246;stroke-linecap:square;stroke-dasharray:none;stroke-opacity:1"
+       x="45.253792"
+       y="41.950119"
+       id="text461-0"><tspan
+         sodipodi:role="line"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.52778px;font-family:Arial;-inkscape-font-specification:Arial;fill:#646464;fill-opacity:1;stroke:none;stroke-width:0.246"
+         x="45.253792"
+         y="41.950119"
+         id="tspan461-0">PM1: 89 MHz</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:3.52778px;font-family:Arial;-inkscape-font-specification:'Arial Bold';display:inline;fill:#d71b2f;fill-opacity:0.03;stroke:#323232;stroke-width:0.246;stroke-linecap:square;stroke-dasharray:none;stroke-opacity:1"
+       x="77.288445"
+       y="41.937046"
+       id="text461-0-5"><tspan
+         sodipodi:role="line"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.52778px;font-family:Arial;-inkscape-font-specification:Arial;fill:#646464;fill-opacity:1;stroke:none;stroke-width:0.246"
+         x="77.288445"
+         y="41.937046"
+         id="tspan461-0-4">PM2: 86 MHz</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:3.175px;font-family:Arial;-inkscape-font-specification:'Arial Bold';display:inline;fill:#d71b2f;fill-opacity:0.03;stroke:#323232;stroke-width:0.246;stroke-linecap:square;stroke-dasharray:none;stroke-opacity:1"
+       x="99.462631"
+       y="117.09727"
+       id="text461-3"><tspan
+         sodipodi:role="line"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.175px;font-family:Arial;-inkscape-font-specification:Arial;fill:#646464;fill-opacity:1;stroke:none;stroke-width:0.246"
+         x="99.462631"
+         y="117.09727"
+         id="tspan461-7">SYS REF OUT</tspan></text>
+    <path
+       style="display:inline;fill:none;stroke:#2d13b4;stroke-width:0.93;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;enable-background:new"
+       d="m 94.703495,87.705621 -51.062172,-10e-6"
+       id="path360"
+       inkscape:connector-curvature="0"
+       sodipodi:nodetypes="cc" />
+    <path
+       style="display:inline;fill:none;stroke:#2d13b4;stroke-width:0.93;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;enable-background:new"
+       d="m 109.48167,60.170274 -13.907309,-10e-6"
+       id="path360-3"
+       inkscape:connector-curvature="0"
+       sodipodi:nodetypes="cc" />
+    <path
+       style="display:inline;fill:none;stroke:#2d13b4;stroke-width:0.93;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;enable-background:new"
+       d="m 96.011912,60.679289 -10e-6,26.482802"
+       id="path360-7"
+       inkscape:connector-curvature="0"
+       sodipodi:nodetypes="cc" />
+    <rect
+       id="rect500"
+       height="7.4998794"
+       width="2.6246667"
+       i:knockout="Off"
+       y="22.597149"
+       x="-111.23203"
+       style="display:inline;fill:url(#linearGradient577);fill-opacity:1;stroke:#323232;stroke-width:0.15;stroke-dasharray:none;stroke-opacity:1;enable-background:new"
+       inkscape:label="OG BS"
+       transform="rotate(-135)" />
+    <g
+       style="display:inline;enable-background:new"
+       i:rgbTrio="#4F008000FFFF"
+       i:dimmedPercent="50"
+       i:layer="yes"
+       id="g412"
+       transform="matrix(0.32748929,0,0,0.32748929,105.29716,55.759387)"
+       inkscape:label="OG PD">
+      <path
+         id="path411"
+         d="m 6.044,1.792 c -0.986,0 -1.936,0.148 -2.835,0.417 v 19.01 c 0.899,0.268 1.849,0.416 2.835,0.416 5.479,0 9.921,-4.441 9.921,-9.921 0,-5.48 -4.442,-9.922 -9.921,-9.922 z"
+         i:knockout="Off"
+         style="display:inline;fill:url(#radialGradient451);fill-opacity:1;stroke:#323232;stroke-width:0.45803;stroke-dasharray:none;stroke-opacity:1;enable-background:new"
+         transform="translate(-2.7354586e-6,3.4352269e-5)" />
+      <rect
+         id="rect412"
+         height="22.677999"
+         width="2.835"
+         i:knockout="Off"
+         y="0.375"
+         x="0.375"
+         style="display:inline;fill:#323232;fill-opacity:1;stroke:none;stroke-width:0.75;enable-background:new"
+         transform="translate(-2.7354586e-6,3.4352269e-5)" />
+    </g>
+    <g
+       style="display:inline;enable-background:new"
+       i:rgbTrio="#4F008000FFFF"
+       i:dimmedPercent="50"
+       i:layer="yes"
+       id="g401"
+       transform="matrix(0.18708867,0.18708867,-0.18708867,0.18708867,97.920347,83.967692)">
+      <rect
+         id="rect400"
+         height="28.346001"
+         width="9.9209995"
+         i:knockout="Off"
+         y="0.375"
+         x="0.375"
+         style="display:inline;fill:url(#linearGradient450);fill-opacity:1;stroke:#323232;stroke-width:0.566929;stroke-dasharray:none;stroke-opacity:1;enable-background:new"
+         transform="translate(-1.4845214e-5)" />
+      <rect
+         id="rect401"
+         height="28.346001"
+         width="2.836"
+         i:knockout="Off"
+         y="0.375"
+         x="7.46"
+         style="display:inline;fill:#323232;fill-opacity:1;stroke:none;stroke-width:0.748346;stroke-dasharray:none;stroke-opacity:1;enable-background:new"
+         transform="translate(-1.4845214e-5)" />
+    </g>
+    <g
+       id="g428-4"
+       transform="matrix(-0.27811518,0,0,-0.2729089,75.03341,92.220846)"
+       style="display:inline;stroke-width:1.18871"
+       inkscape:label="OG EOM">
+      <linearGradient
+         gradientTransform="matrix(0.8,0,0,0.8,-35.0284,-61.5817)"
+         y2="86.302696"
+         x2="63.7393"
+         y1="107.5635"
+         x1="63.7393"
+         gradientUnits="userSpaceOnUse"
+         id="linearGradient3">
+        <stop
+           id="stop419-04"
+           style="stop-color:#FFFFFF"
+           offset="0" />
+        <stop
+           id="stop420-8"
+           style="stop-color:#FFFF99"
+           offset="0.2501" />
+        <stop
+           id="stop421-7"
+           style="stop-color:#FFFF58"
+           offset="0.428" />
+        <stop
+           id="stop422-77"
+           style="stop-color:#FFFF3E"
+           offset="0.5112" />
+        <stop
+           id="stop423-9"
+           style="stop-color:#FFFF53"
+           offset="0.581" />
+        <stop
+           id="stop424-3"
+           style="stop-color:#FFFF89"
+           offset="0.7253" />
+        <stop
+           id="stop425-1"
+           style="stop-color:#FFFFE0"
+           offset="0.9301" />
+        <stop
+           id="stop426-3"
+           style="stop-color:#FFFFFF"
+           offset="1" />
+        <a:midPointStop
+           style="stop-color:#FFFFFF"
+           offset="0" />
+        <a:midPointStop
+           style="stop-color:#FFFFFF"
+           offset="0.4636" />
+        <a:midPointStop
+           style="stop-color:#FFFF3E"
+           offset="0.5112" />
+        <a:midPointStop
+           style="stop-color:#FFFF3E"
+           offset="0.5441" />
+        <a:midPointStop
+           style="stop-color:#FFFFFF"
+           offset="1" />
+      </linearGradient>
+      <rect
+         id="rect426-8"
+         height="17.009001"
+         width="31.18"
+         i:knockout="Off"
+         y="7.7143598"
+         x="0.375"
+         style="fill:url(#linearGradient4);fill-opacity:1;stroke:#323232;stroke-width:0.544465;stroke-dasharray:none;stroke-opacity:1" />
+      <rect
+         id="rect427-8"
+         height="4.2519999"
+         width="31.181"
+         i:knockout="Off"
+         y="1.4225619"
+         x="0.37450027"
+         style="fill:#99acba;fill-opacity:1;stroke:none;stroke-width:0.544465;stroke-dasharray:none;stroke-opacity:1" />
+      <rect
+         id="rect428-0"
+         height="4.2519999"
+         width="31.181"
+         i:knockout="Off"
+         y="26.763159"
+         x="0.37450027"
+         style="fill:#99acba;fill-opacity:1;stroke:none;stroke-width:0.544465;stroke-dasharray:none;stroke-opacity:1" />
+    </g>
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.25;stroke-linecap:square;stroke-opacity:1;marker-end:url(#Triangle-3)"
+       d="m 111.23353,59.658683 c 2.74851,2.532937 5.49701,5.065869 7.03294,8.54196 1.53593,3.476092 1.85928,7.895163 3.36829,11.425132 1.50901,3.529969 4.20356,6.170631 7.41019,7.57183 3.20662,1.401199 6.92511,1.562873 10.64367,1.72455"
+       id="path4"
+       inkscape:path-effect="#path-effect4"
+       inkscape:original-d="m 111.23353,59.658683 c 2.74851,2.532933 5.49701,5.065866 8.24551,7.598802 0.32336,4.41925 0.64671,8.838321 0.97006,13.257485 2.69467,2.640771 5.38922,5.281437 8.08383,7.922154 3.71864,0.161681 7.43713,0.323355 11.15569,0.485031" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.25;stroke-linecap:square;stroke-opacity:1;marker-end:url(#Triangle-3)"
+       d="m 150.84431,89.083831 c 1.56287,-3.395209 3.12575,-6.790421 5.92818,-9.242532 2.80244,-2.45211 6.84427,-3.961059 12.23356,-4.715551 5.38929,-0.754491 12.12568,-0.754491 17.29937,-1.050904 5.17369,-0.296413 8.7844,-0.889216 11.47903,-2.398223 2.69463,-1.509008 4.47303,-3.934107 5.34878,-5.362254 0.87576,-1.428147 0.84882,-1.85928 0.82189,-2.290415"
+       id="path5"
+       inkscape:path-effect="#path-effect5"
+       inkscape:original-d="m 150.84431,89.083831 c 1.56287,-3.39521 3.12575,-6.79042 4.68862,-10.18563 4.042,-1.509011 8.08383,-3.017961 12.12575,-4.526944 6.73666,0 13.47305,0 20.20958,0 3.61085,-0.592828 7.22156,-1.185629 10.83234,-1.778444 1.77848,-2.425197 3.55688,-4.850299 5.33532,-7.275449 -0.0269,-0.431146 -0.0539,-0.862275 -0.0808,-1.293412"
+       sodipodi:nodetypes="ccccccc" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.25;stroke-linecap:square;stroke-opacity:1;marker-end:url(#Triangle-3)"
+       d="m 150.84431,89.083831 c 1.56287,-3.395209 3.12575,-6.790421 5.92818,-9.242532 2.80244,-2.45211 6.84427,-3.961059 12.23356,-4.715551 5.38929,-0.754491 12.12568,-0.754491 17.29937,-1.050904 5.17369,-0.296413 8.7844,-0.889216 11.47903,-2.398223 2.69463,-1.509008 4.47303,-3.934107 5.37572,-5.429621 0.90268,-1.495513 0.92962,-2.061374 0.95655,-2.62724"
+       id="path5-8"
+       inkscape:path-effect="#path-effect5-8"
+       inkscape:original-d="m 150.84431,89.083831 c 1.56287,-3.39521 3.12575,-6.79042 4.68862,-10.18563 4.042,-1.509011 8.08383,-3.017961 12.12575,-4.526944 6.73666,0 13.47305,0 20.20958,0 3.61085,-0.592828 7.22156,-1.185629 10.83234,-1.778444 1.77848,-2.425197 3.55688,-4.850299 5.33532,-7.275449 0.0269,-0.565879 0.0539,-1.131736 0.0808,-1.697604"
+       transform="matrix(1,0,0,-1,0.22345892,148.44291)"
+       sodipodi:nodetypes="ccccccc" />
+    <path
+       style="fill:none;fill-opacity:1;stroke:#000004;stroke-width:0.25;stroke-linecap:square;stroke-opacity:1;marker-end:url(#Triangle-3)"
+       d="m 157.30797,97.86019 c -3.50589,5.86856 -7.01179,11.73713 -9.61957,15.23762 -2.60777,3.50049 -4.31731,4.63283 -12.66303,5.24257 -8.34572,0.60973 -23.32691,0.69677 -34.08757,0.69142 -10.760669,-0.005 -17.300103,-0.10308 -21.736059,-2.75409 -4.435956,-2.65101 -6.767892,-7.85496 -7.846548,-12.19739 -1.078657,-4.342423 -0.903907,-7.822891 -0.729153,-11.303425"
+       id="path7"
+       inkscape:path-effect="#path-effect7"
+       inkscape:original-d="m 157.30797,97.86019 c -3.50589,5.86856 -7.01179,11.73713 -10.51769,17.60569 -1.70965,1.13241 -3.41919,2.26476 -5.12884,3.39718 -14.98179,0.087 -29.96298,0.17409 -44.944477,0.26114 -6.539831,-0.0978 -13.079266,-0.19549 -19.6191,-0.29323 -2.332075,-5.20427 -4.664012,-10.40822 -6.996084,-15.61247 0.174757,-3.480603 0.349507,-6.961071 0.524261,-10.441605"
+       sodipodi:nodetypes="ccccccc" />
+  </g>
+</svg>
